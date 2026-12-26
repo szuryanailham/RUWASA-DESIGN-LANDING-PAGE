@@ -1,30 +1,33 @@
+import NavigationMenu from "./NavigationMenu";
+import Image from "next/image";
 import { navigation } from "@/content/site";
 
 export default function Navbar() {
-  const { brand, links, consultation } = navigation;
+  const { brand, consultation } = navigation;
 
   return (
     <nav
       aria-label="Navigasi utama"
-      className="flex items-center justify-between gap-[14px] px-[22px] py-[18px] text-[13px] text-white max-[360px]:px-3"
+      className="relative z-20 flex items-center justify-between gap-2 bg-black px-[22px] py-[18px] text-[13px] text-white max-[360px]:px-2"
     >
-      <b className="tracking-[0.1em]">
-        {brand[0]}
-        <br />
-        {brand[1]}
-      </b>
-      {links.map(({ href, label }) => (
-        <a
-          key={href}
-          href={href}
-          className="hover:underline underline-offset-4 [@media(max-width:800px)]:hidden"
-        >
-          {label}
-        </a>
-      ))}
+      <a
+        href="#beranda"
+        className="relative h-14 w-16 shrink-0 overflow-hidden"
+      >
+        {/* Offset the transparent margins around the artwork in the source PNG. */}
+        <Image
+          src={brand.src}
+          alt={brand.alt}
+          width={180}
+          height={320}
+          loading="eager"
+          className="absolute -top-[45px] -left-[60px] h-auto max-w-none brightness-0 invert"
+        />
+      </a>
+      <NavigationMenu />
       <a
         href={consultation.href}
-        className="rounded-[7px] border border-white bg-white px-[18px] py-[9px] text-center text-ink hover:bg-background max-[360px]:px-2"
+        className="rounded-[7px] border border-white bg-black px-[18px] py-[9px] text-center text-white hover:text-[#D4AF37] max-[801px]:hidden"
       >
         {consultation.label}
       </a>
