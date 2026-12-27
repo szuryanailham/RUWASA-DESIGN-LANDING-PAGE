@@ -11,7 +11,7 @@ export default function RoomTour() {
   const canvas = useRef<HTMLCanvasElement>(null);
   const viewer = useRef<Awaited<ReturnType<typeof createViewer>> | null>(null);
   const [state, setState] = useState<"idle" | "loading" | "ready" | "error">("idle");
-  const [percent, setPercent] = useState(0);
+  const [percent, setPercent] = useState<number | null>(null);
   const [active, setActive] = useState(0);
 
   const [moving, setMoving] = useState(false);
@@ -51,7 +51,7 @@ export default function RoomTour() {
   }
 
   async function start() {
-    setPercent(0);
+    setPercent(null);
     setState("loading");
     try {
       const { createViewer } = await import("./tourViewer");
@@ -93,15 +93,34 @@ export default function RoomTour() {
         )}
         {state !== "ready" && (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-black/45 px-6 text-center text-white">
-            <p role="status">
-              {state === "error" ? "Model gagal dimuat. Periksa koneksi dan dukungan WebGL di peramban Anda."
-                : state === "loading" ? (percent === 100 ? "Menyiapkan tampilan…" : `Memuat model · ${percent}%`)
-                : "Model 3D · 34 MB"}
-            </p>
-            {state !== "loading" && (
-              <button onClick={start} className="cursor-pointer rounded-[7px] bg-white px-6 py-3 font-semibold text-ink hover:bg-background">
-                {state === "error" ? "Coba lagi" : "Mulai tur 3D"} →
-              </button>
+            {state === "loading" ? (
+              <div className="flex w-full max-w-xs flex-col items-center gap-3 rounded-xl bg-black/65 p-5">
+                <span aria-hidden="true" className="size-8 rounded-full border-2 border-white/30 border-t-[#e6c777] motion-safe:animate-spin" />
+                <p role="status" className="font-semibold">
+                  {percent === 100 ? "Menyiapkan tampilan 3D…" : "Memuat tur 3D…"}
+                </p>
+                {percent !== null && percent < 100 && (
+                  <div className="flex w-full items-center gap-3">
+                    <div role="progressbar" aria-label="Unduhan model 3D" aria-valuenow={percent}
+                      className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/25">
+                      <div className="h-full rounded-full bg-[#e6c777] motion-safe:transition-[width]" style={{ width: percent + "%" }} />
+                    </div>
+                    <span className="text-sm tabular-nums">{percent}%</span>
+                  </div>
+                )}
+                <p className="text-sm text-white/85">
+                  {percent === 100 ? "Tur akan terbuka otomatis." : "Model 34 MB · Mohon tunggu sebentar."}
+                </p>
+              </div>
+            ) : (
+              <>
+                <p role="status">
+                  {state === "error" ? "Model gagal dimuat. Periksa koneksi dan dukungan WebGL di peramban Anda." : "Model 3D · 34 MB"}
+                </p>
+                <button onClick={start} className="cursor-pointer rounded-[7px] bg-white px-6 py-3 font-semibold text-ink hover:bg-background">
+                  {state === "error" ? "Coba lagi" : "Mulai tur 3D"} →
+                </button>
+              </>
             )}
           </div>
         )}

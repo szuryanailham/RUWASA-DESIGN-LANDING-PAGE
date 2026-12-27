@@ -65,7 +65,7 @@ export async function createViewer(canvas: HTMLCanvasElement, progress: (percent
 
   try {
     const model = await new GLTFLoader().loadAsync("/assets/tasikmadu.glb", (event) => {
-      if (event.total) progress(Math.round(event.loaded / event.total * 100));
+      if (event.total) progress(Math.min(100, Math.floor(event.loaded / event.total * 100)));
     });
     scene.add(model.scene);
     show(0);

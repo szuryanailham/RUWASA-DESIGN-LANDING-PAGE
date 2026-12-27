@@ -94,3 +94,39 @@ body {
     animation-delay: 360ms;
   }
 }
+
+.initial-loader {
+  /* Keep the page accessible even if hydration fails. */
+  animation: dismiss-loader 350ms ease 5s forwards;
+}
+
+.initial-loader[data-ready="true"] {
+  animation-delay: 800ms;
+}
+
+.initial-loader:focus-within,
+body:has(:focus-visible) .initial-loader {
+  display: none;
+}
+
+.initial-logo {
+  /* Center the white mark within the portrait PNG's transparent margins. */
+  width: 140px;
+  height: 120px;
+  background-size: 397.2px auto;
+  background-position: -133px -100px;
+  filter: brightness(0.12);
+}
+
+@keyframes dismiss-loader {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .initial-loader {
+    animation-duration: 1ms;
+  }
+}
