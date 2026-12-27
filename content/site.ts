@@ -23,11 +23,11 @@ export const navigation = {
         },
         {
           href: "#design-build",
-          label: "Jasa Konstruksi Rumah dengan Pengawasan Pembangunan yang Terencana",
+          label: "Jasa Konstruksi Rumah dengan Pengawasan yang Terencana",
           menuLabel: "Design & Build",
           image: "/image/service-3.webp",
           alt: "Tim proyek membahas gambar kerja di lokasi pembangunan",
-          text: "Kesibukan pekerjaan dan keterbatasan waktu untuk mengawasi pembangunan seharusnya tidak menjadi penghalang dalam mewujudkan rumah impian. Ruwasa Design hadir melalui jasa desain dan konstruksi rumah yang mendampingi Anda mulai dari perencanaan hingga pengawasan pembangunan rumah, sehingga Anda dapat tetap fokus pada pekerjaan dan mewujudkan rumah impian dengan lebih aman dan tenang.",
+          text: "Kesibukan pekerjaan dan keterbatasan waktu untuk mengawasi pembangunan seharusnya tidak menjadi penghalang dalam mewujudkan rumah impian. Ruwasa Design hadir melalui jasa desain dan konstruksi rumah yang mendampingi setiap tahapan, mulai dari perencanaan hingga pengawasan pembangunan, sehingga Anda dapat tetap fokus pada pekerjaan dan menjalani proses pembangunan dengan lebih aman dan tenang.",
         },
       ],
     },

@@ -4,22 +4,22 @@ import panels from "@/public/image/why-ruwasa.png";
 const values = [
   {
     name: "Ruang",
-    title: "Memahami Kebutuhan Anda",
-    description: "Kami percaya bahwa rumah yang baik bukan hanya tentang keindahan desain, tetapi juga tentang bagaimana setiap ruang mencerminkan karakter, kebutuhan, dan kehidupan keluarga Anda.",
+    title: "Merancang Rumah yang Memahami Anda",
+    description: "Setiap keluarga memiliki karakter, kebutuhan, dan cara hidup yang berbeda. Melalui layanan desain arsitektur dan desain interior, kami membantu merancang setiap ruang agar tidak hanya indah secara visual, tetapi juga fungsional, nyaman, dan sesuai dengan kehidupan keluarga Anda.",
     alt: "Ayah dan dua anak membaca bersama di ruang keluarga yang menyatu dengan dapur.",
     position: "object-left",
   },
   {
     name: "Waktu",
-    title: "Menghargai Setiap Proses",
-    description: "Kami memahami bahwa membangun rumah membutuhkan waktu, tenaga, dan biaya yang tidak sedikit. Oleh karena itu, kami mengutamakan perencanaan dan koordinasi sejak awal agar setiap tahapan pembangunan lebih terarah.",
+    title: "Mendampingi Setiap Proses Pembangunan",
+    description: "Kami memahami bahwa membangun rumah membutuhkan waktu, tenaga, dan biaya yang tidak sedikit. Melalui perencanaan pembangunan, Rencana Anggaran Biaya (RAB) yang transparan, serta pengawasan konstruksi yang terencana, kami mendampingi setiap tahapan agar Anda dapat menjalani proses pembangunan dengan lebih aman dan tenang.",
     alt: "Arsitek meninjau gambar rancangan di meja dengan sampel material.",
     position: "object-center",
   },
   {
     name: "Asa",
-    title: "Mewujudkan Harapan Anda",
-    description: "Kami membantu menerjemahkan harapan Anda melalui rancangan arsitektur, visualisasi 3D, pemilihan material, hingga proses pembangunan yang disesuaikan dengan kebutuhan dan anggaran Anda.",
+    title: "Mewujudkan Rumah Impian Anda",
+    description: "Setiap rumah berawal dari sebuah harapan. Melalui perancangan arsitektur, visualisasi desain rumah 3D, pemilihan material, hingga pelaksanaan konstruksi rumah, kami membantu menerjemahkan harapan Anda menjadi hunian nyata yang sesuai dengan kebutuhan, keinginan, dan anggaran Anda.",
     alt: "Rumah tropis dua lantai dengan fasad kayu, taman, dan kolam renang.",
     position: "object-right",
   },
@@ -32,13 +32,15 @@ export default function WhyRuwasa() {
         Why Ruwasa
       </p>
       <h2 className="max-w-4xl text-4xl font-medium tracking-tight text-balance lg:text-5xl">
-        Lebih dari Sekadar Membangun Rumah, Kami Mendampingi Perjalanan Anda.
+        Membangun Rumah Impian Seharusnya Menjadi Perjalanan yang Menenangkan
       </h2>
       <p className="mt-5 max-w-2xl text-base leading-relaxed text-pretty text-[#645f58]">
-        Bagi kami, setiap rumah memiliki cerita, setiap proses memiliki makna,
-        dan setiap keluarga memiliki harapan yang ingin diwujudkan. Melalui
-        filosofi Ruang, Waktu, dan Asa, Ruwasa hadir sebagai teman perjalanan
-        Anda dalam merancang dan membangun rumah impian.
+        Melalui filosofi Ruang, Waktu, dan Asa, Ruwasa Design hadir sebagai
+        teman perjalanan Anda dalam mewujudkan rumah impian melalui layanan
+        desain arsitektur dan konstruksi rumah di Solo dan sekitarnya.
+        Didukung oleh perencanaan yang matang, anggaran yang transparan, serta
+        pengawasan pembangunan yang terencana, kami berkomitmen memberikan
+        rasa aman dan ketenangan di setiap langkah perjalanan Anda.
       </p>
       <div className="mt-10 grid gap-10 lg:grid-cols-3 lg:gap-7">
         {values.map(({ name, title, description, alt, position }, index) => (

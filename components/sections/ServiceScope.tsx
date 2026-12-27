@@ -51,14 +51,26 @@ export default function ServiceScope() {
         Our Services
       </p>
       <h2 className="max-w-3xl text-4xl font-medium tracking-tight text-balance lg:text-5xl">
-        Dari Sebuah Rancangan hingga Ruang yang Bermakna
+        Jasa Desain dan Konstruksi Rumah di Solo, Teman Perjalanan Mewujudkan Rumah Impian Anda
       </h2>
-      <p className="mt-5 max-w-2xl text-base leading-relaxed text-pretty text-[#645f58]">
-        Setiap perjalanan membangun rumah memiliki kebutuhan yang berbeda.
-        Ruwasa Design menghadirkan layanan perancangan arsitektur, interior,
-        perencanaan anggaran, hingga pembangunan yang dapat disesuaikan dengan
-        kebutuhan Anda.
-      </p>
+      <div className="mt-5 max-w-2xl space-y-4 text-base leading-relaxed text-pretty text-[#645f58]">
+        <p>
+          Membangun rumah impian bukanlah perjalanan yang mudah. Mulai dari
+          kesulitan menentukan desain, kekhawatiran terhadap biaya tak terduga,
+          hingga keterbatasan waktu mengawasi pembangunan.
+        </p>
+        <p>
+          Ruwasa Design hadir mendampingi setiap langkah Anda melalui layanan
+          desain arsitektur, desain interior, perencanaan anggaran yang transparan,
+          hingga jasa konstruksi rumah di Solo, Solo Baru, Karanganyar, Sukoharjo,
+          Boyolali, Klaten, Sragen, dan Wonogiri.
+        </p>
+        <p>
+          Melalui layanan tersebut, kami tidak hanya ingin membantu Anda membangun
+          rumah impian, tetapi juga menjadi teman perjalanan yang memberikan rasa
+          aman dan ketenangan dalam setiap tahap pembangunannya.
+        </p>
+      </div>
       <div className="mt-10 divide-y divide-ink/15 border-y border-ink/15">
         {services.map(({ title, description, items }, index) => (
           <article key={title} className="grid gap-5 py-8 md:grid-cols-2 md:gap-12 lg:py-10">

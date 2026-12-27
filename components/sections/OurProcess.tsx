@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { navigation } from "@/content/site";
 
 const steps = [
   {
@@ -116,16 +115,6 @@ export default function OurProcess() {
           })}
         </ol>
       </div>
-      <p className="mx-auto mt-12 max-w-3xl text-center font-serif text-2xl leading-snug text-balance italic before:mx-auto before:mb-6 before:block before:h-px before:w-12 before:bg-[#b18d32] lg:text-3xl">
-        Dari sebuah percakapan hingga menjadi tempat Anda pulang, Ruwasa hadir
-        mendampingi perjalanan Anda.
-      </p>
-      <a
-        href={navigation.consultation.href}
-        className="mx-auto mt-8 block w-fit rounded-[7px] border border-[#D4AF37] bg-black px-5 py-3 text-center text-white hover:text-[#D4AF37]"
-      >
-        Mulai Perjalanan Anda <span aria-hidden="true">→</span>
-      </a>
     </section>
   );
 }

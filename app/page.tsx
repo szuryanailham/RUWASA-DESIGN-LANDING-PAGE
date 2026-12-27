@@ -1,3 +1,4 @@
+import BudgetPricing from "@/components/sections/BudgetPricing";
 import OurProcess from "@/components/sections/OurProcess";
 import WhyRuwasa from "@/components/sections/WhyRuwasa";
 import ServiceScope from "@/components/sections/ServiceScope";
@@ -55,12 +56,6 @@ export default function Home() {
               Konsultasi Proyek <span aria-hidden="true">→</span>
             </a>
             <a
-              href="#project-list"
-              className="rounded-[7px] border border-white bg-black/30 px-6 py-3 transition-colors hover:bg-white hover:text-black"
-            >
-              Lihat Portofolio
-            </a>
-            <a
               href="#room-tour"
               className="rounded-[7px] border border-white bg-black/30 px-6 py-3 transition-colors hover:bg-white hover:text-black"
             >
@@ -79,6 +74,7 @@ export default function Home() {
               <ServiceScope />
               <WhyRuwasa />
               <OurProcess />
+              <BudgetPricing />
             </div>
           );
 
