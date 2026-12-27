@@ -106,7 +106,11 @@ export default function Home() {
                       <h3 className="mt-6 mb-3 text-2xl font-medium tracking-tight">
                         {label}
                       </h3>
-                      <p className="leading-relaxed text-pretty text-[#645f58]">{text}</p>
+                      {text.split("\n\n").map((paragraph) => (
+                        <p key={paragraph} className="mt-3 leading-relaxed text-pretty text-[#645f58]">
+                          {paragraph}
+                        </p>
+                      ))}
                     </article>
                   ))}
                 </div>
@@ -147,6 +151,24 @@ export default function Home() {
           <p className="max-w-lg">{consultation.text}</p>
         </section>
       </main>
+      <footer className="bg-ink text-background">
+        <nav aria-label="Peta situs" className="mx-auto grid max-w-[1120px] grid-cols-2 gap-8 px-[22px] py-12 text-sm md:grid-cols-4 md:px-12">
+          {groups.map(({ label, links }) => (
+            <div key={label}>
+              <h2 className="mb-4 font-semibold">{label}</h2>
+              <ul className="space-y-2 text-white/80">
+                {links.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href} className="hover:underline">
+                      {"menuLabel" in link ? link.menuLabel : link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
+      </footer>
     </>
   );
 }

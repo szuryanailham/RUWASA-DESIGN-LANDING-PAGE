@@ -110,14 +110,14 @@ export default function NavigationMenu() {
                 id={`links-${label}`}
                 className="navigation-panel mt-2 gap-1 rounded-xl border border-black/5 bg-white p-2 text-ink shadow-[0_10px_32px_rgba(0,0,0,0.16)] min-[801px]:absolute min-[801px]:top-full min-[801px]:-left-4 min-[801px]:w-56"
               >
-                {links.map(({ href, label }) => (
-                  <li key={label}>
+                {links.map((link) => (
+                  <li key={link.href}>
                     <a
-                      href={href}
+                      href={link.href}
                       onClick={close}
                       className="block rounded px-3 py-2.5 hover:bg-background"
                     >
-                      {label}
+                      {"menuLabel" in link ? link.menuLabel : link.label}
                     </a>
                   </li>
                 ))}

@@ -97,11 +97,11 @@ body {
 
 .initial-loader {
   /* Keep the page accessible even if hydration fails. */
-  animation: dismiss-loader 350ms ease 5s forwards;
+  animation: dismiss-loader 350ms ease 17s forwards;
 }
 
 .initial-loader[data-ready="true"] {
-  animation-delay: 800ms;
+  animation-delay: 250ms;
 }
 
 .initial-loader:focus-within,
@@ -111,10 +111,10 @@ body:has(:focus-visible) .initial-loader {
 
 .initial-logo {
   /* Center the white mark within the portrait PNG's transparent margins. */
-  width: 140px;
-  height: 120px;
-  background-size: 397.2px auto;
-  background-position: -133px -100px;
+  width: 35px;
+  height: 30px;
+  background-size: 99.3px auto;
+  background-position: -33.25px -25px;
   filter: brightness(0.12);
 }
 
@@ -129,4 +129,20 @@ body:has(:focus-visible) .initial-loader {
   .initial-loader {
     animation-duration: 1ms;
   }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .initial-logo {
+    animation: logo-pulse 1.6s ease-in-out infinite alternate;
+  }
+
+}
+
+@keyframes logo-pulse {
+  from { opacity: 0.6; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (scripting: none) {
+  .initial-loader { display: none; }
 }
