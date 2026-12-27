@@ -1,3 +1,8 @@
+import OurProcess from "@/components/sections/OurProcess";
+import WhyRuwasa from "@/components/sections/WhyRuwasa";
+import ServiceScope from "@/components/sections/ServiceScope";
+import RoomTour from "@/components/sections/RoomTour";
+import FeaturedProjects from "@/components/sections/FeaturedProjects";
 import Image from "next/image";
 import About from "@/components/sections/About";
 import Navbar from "@/components/sections/Navbar";
@@ -17,7 +22,7 @@ export default function Home() {
           muted
           loop
           playsInline
-          poster="/assets/hero-image.png"
+          poster="/image/arunika.png"
           className="pointer-events-none absolute inset-0 -z-20 size-full object-cover"
         >
           <source
@@ -50,10 +55,16 @@ export default function Home() {
               Konsultasi Proyek <span aria-hidden="true">→</span>
             </a>
             <a
+              href="#project-list"
+              className="rounded-[7px] border border-white bg-black/30 px-6 py-3 transition-colors hover:bg-white hover:text-black"
+            >
+              Lihat Portofolio
+            </a>
+            <a
               href="#room-tour"
               className="rounded-[7px] border border-white bg-black/30 px-6 py-3 transition-colors hover:bg-white hover:text-black"
             >
-              Lihat Tour 3D
+              Tur Rumah 3D
             </a>
           </div>
         </div>
@@ -61,6 +72,16 @@ export default function Home() {
       <main className="mx-auto max-w-[1120px] px-[22px] md:px-12">
         <About />
         {groups.map(({ label, links }) => {
+          if (label === "Projects") return (
+            <div key={label}>
+              <FeaturedProjects />
+              <RoomTour />
+              <ServiceScope />
+              <WhyRuwasa />
+              <OurProcess />
+            </div>
+          );
+
           if (label === "Services") {
             return (
               <section key={label} id="services" className="border-b border-ink/15 py-16 lg:py-24">
@@ -91,7 +112,7 @@ export default function Home() {
                 </div>
                 <a
                   href={consultation.href}
-                  className="mt-8 inline-block rounded-[7px] border border-[#D4AF37] bg-black px-5 py-3 text-white hover:text-[#D4AF37]"
+                  className="mx-auto mt-8 block w-fit rounded-[7px] border border-[#D4AF37] bg-black px-5 py-3 text-white hover:text-[#D4AF37]"
                 >
                   {consultation.label}
                 </a>
@@ -105,7 +126,7 @@ export default function Home() {
                 {label}
               </h2>
               <div className="grid gap-8 md:grid-cols-3">
-                {links.filter(({ href }) => href !== "#about").map(({ href, label, text }) => (
+                {links.filter(({ href }) => href !== "#about" && href !== "#process").map(({ href, label, text }) => (
                   <article
                     key={href}
                     id={href.slice(1)}

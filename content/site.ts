@@ -24,28 +24,16 @@ export const navigation = {
           label: "Design & Build",
           image: "/image/service-3.webp",
           alt: "Tim proyek membahas gambar kerja di lokasi pembangunan",
-          text: "Melalui layanan Design & Build, kami menyelaraskan proses perancangan dan pembangunan sejak awal, sehingga desain rumah, pemilihan material, dan lingkup pekerjaan dapat disesuaikan dengan kebutuhan serta anggaran Anda.",
+          text: "Kami menyelaraskan proses perancangan dan pembangunan sejak awal, sehingga desain rumah, pemilihan material, dan lingkup pekerjaan dapat disesuaikan dengan kebutuhan serta anggaran Anda.",
         },
       ],
     },
     {
       label: "Projects",
       links: [
-        {
-          href: "#project-list",
-          label: "Project List",
-          text: "Daftar proyek sedang disiapkan.",
-        },
-        {
-          href: "#case-study",
-          label: "Case Study",
-          text: "Studi kasus proyek akan ditambahkan di sini.",
-        },
-        {
-          href: "#room-tour",
-          label: "3D Room Tour",
-          text: "Tur interaktif belum tersedia.",
-        },
+        { href: "#project-list", label: "Portofolio" },
+        { href: "#case-study", label: "Studi Kasus" },
+        { href: "#room-tour", label: "3D Room Tour" },
       ],
     },
     {
