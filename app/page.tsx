@@ -1,3 +1,4 @@
+import ProjectGallery from "@/components/sections/ProjectGallery";
 import BudgetPricing from "@/components/sections/BudgetPricing";
 import OurProcess from "@/components/sections/OurProcess";
 import WhyRuwasa from "@/components/sections/WhyRuwasa";
@@ -75,6 +76,7 @@ export default function Home() {
               <WhyRuwasa />
               <OurProcess />
               <BudgetPricing />
+              <ProjectGallery />
             </div>
           );
 

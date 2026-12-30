@@ -102,7 +102,7 @@ export default function BudgetPricing() {
   }
 
   return (
-    <section aria-labelledby={id} className="-mx-0.5 max-w-[1280px] border-b border-ink/15 py-16 md:mx-auto lg:py-28">
+    <section id="pricing" aria-labelledby={id} className="-mx-0.5 max-w-[1280px] border-b border-ink/15 py-16 md:mx-auto lg:py-28">
       <p className="mb-5 flex items-center gap-3 text-xs font-semibold tracking-[0.15em] uppercase before:h-px before:w-10 before:bg-[#b18d32]">
         Budget &amp; Pricing
       </p>
@@ -200,7 +200,7 @@ export default function BudgetPricing() {
         </div>
       </dl>
 
-      <div className="border-y border-ink/15">
+      <div className="border-t border-ink/15">
         <h3 className="py-5 text-base font-medium">Informasi dan Ketentuan Harga</h3>
         <ul className="list-disc space-y-2 pb-6 pl-5 text-[#645f58] marker:text-[#b18d32]">
           <li>{architectureMinimum}</li>
@@ -209,16 +209,6 @@ export default function BudgetPricing() {
           <li>Biaya transportasi, akomodasi, cetak, dan perizinan belum termasuk.</li>
           <li>Ketentuan revisi dan pembayaran disepakati sebelum pekerjaan dimulai.</li>
         </ul>
-      </div>
-
-      <div className="mx-auto mt-14 max-w-xl text-center">
-        <h3 className="text-3xl font-medium tracking-tight text-balance lg:text-4xl">
-          Mari Rencanakan Rumah Impian Sesuai Anggaran Anda
-        </h3>
-        <p className="mt-4 text-base text-pretty text-[#645f58]">
-          Tidak perlu menentukan semuanya sendiri. Diskusikan kebutuhan, luas bangunan, dan anggaran Anda bersama Ruwasa Design untuk mendapatkan perencanaan yang sesuai.
-        </p>
-        <a href={contact} className={button}>Konsultasikan Anggaran Anda <span aria-hidden="true">→</span></a>
       </div>
     </section>
   );

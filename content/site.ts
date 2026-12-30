@@ -1,6 +1,11 @@
 export const navigation = {
   brand: { src: "/assets/CTA RUWASA LOGO.png", alt: "Ruwasa Studio" },
-  home: "Homepage",
+  sections: [
+    { href: "#about", label: "Tentang" },
+    { href: "#project-list", label: "Portofolio" },
+    { href: "#service-scope", label: "Layanan" },
+    { href: "#pricing", label: "Biaya" },
+  ],
   groups: [
     {
       label: "Services",

@@ -27,9 +27,9 @@ export default function Navbar() {
       <NavigationMenu />
       <a
         href={consultation.href}
-        className="rounded-[7px] border border-white bg-black px-[18px] py-[9px] text-center text-white hover:text-[#D4AF37] max-[801px]:hidden"
+        className="rounded-[7px] border border-white bg-black px-[18px] py-[9px] text-center text-white hover:text-[#D4AF37] hidden min-[801px]:block"
       >
-        {consultation.label}
+        Konsultasi →
       </a>
     </nav>
   );
